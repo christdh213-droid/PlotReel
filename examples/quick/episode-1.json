@@ -1,0 +1,21 @@
+{
+  "title": "Overtime",
+  "seed": 7,
+  "cast": {
+    "ada": {
+      "build": "b", "height": "adult", "skin": "C98A5E", "hair": "bun",
+      "hair_color": "302138", "outfit": "sweater", "top": "21776D",
+      "legs": "38304E", "accent": "F2B742", "voice": "af_bella"
+    }
+  },
+  "scenes": [
+    {
+      "place": "office", "light": "evening", "music": "playful",
+      "people": ["ada"],
+      "beats": [
+        {"say": "Ada invented time travel.", "who": "ada", "does": "thinks", "feeling": "curious"},
+        {"say": "Great. Another Monday.", "speaker": "ada", "who": "ada", "does": "talks", "feeling": "confused", "shot": "close"}
+      ]
+    }
+  ]
+}

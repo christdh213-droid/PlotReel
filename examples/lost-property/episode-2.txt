@@ -1,0 +1,47 @@
+[plaza, day; there: Ines, Milo, Porter]
+NARRATOR: At ten past six tomorrow, Ines will be lost. Her own brother will lose her.   <Ines reads [tag], determined>
+Ines: To lose me, Teo has to find me first. So we wait here, Milo.   <Ines talks -> Milo>
+Milo: Why here?   <Milo asks -> Ines>
+Ines: I told him to wait by the steps. Then I took a phone call.   <Ines confesses -> Milo>
+Milo: You said he ran off.   <Milo talks -> Ines, stern>
+Ines: I say that.   <Ines remembers>
+NARRATOR: They waited until the light went. Nobody came.   <Porter waits -> Ines, sad>
+Ines: Who are you waving at?   <Milo waves -> Porter>
+Milo: Him.   <Milo talks -> Ines, calm>
+Ines: Sorry, what?   <Ines shrugs>
+
+[office, night; there: Vance, Ines, Milo, Porter]
+Vance: Give me the boy. I put him back, and your tag goes blank.   <Vance begs -> Ines>
+Ines: He's your grandson, Vance.   <Ines argues -> Vance>
+Vance: I kept him back once. He was four. Then it printed this.   <Vance touches -> printer [printer: "TEO. LOST BY: INES"], sad>
+Ines: You took Teo.   <Ines accuses -> Vance, furious>
+Vance: I took somebody. I didn't know he had a sister.   <Vance confesses -> Ines>
+Vance: Lost isn't gone, Ines. Everyone can see it, except the one who lost it.   <Vance explains -> Ines, sad>
+Vance: So I gave you both a job. He's been standing next to you for a year.   <Vance talks -> Ines, worried>
+Ines: Sorry, what?   <Ines asks -> Vance, confused>
+NARRATOR: And this time she noticed it. A hole, right in the middle of a conversation.   <Ines realises>
+Ines: Milo. How many people are in this room?   <Ines whispers -> Milo, worried>
+Milo: Four.   <Milo stares -> Ines>
+NARRATOR: She counted again. Three.   <Ines searches, shocked>
+NARRATOR: The note was never blank.   <Porter shows -> Ines [slip: "TWO SUGARS. LOVE, TEO"], touched>
+
+[office, evening; there: Vance, Ines, Milo, Porter]
+Vance: Two people can't lose each other. When he loses you, you'll see him.   <Vance explains -> Ines>
+Ines: And he won't see me.   <Ines nods -> Vance>
+Milo: I'll go back. I don't mind.   <Milo talks -> Ines, determined>
+Ines: I do.   <Ines refuses -> Milo, warm>
+Porter: Tell her no. Vance, tell her!   <Porter begs -> Vance, scared>
+Vance: He says no.   <Vance talks -> Ines, sad>
+Ines: Sorry. What?   <Ines stares -> Vance, sly>
+NARRATOR: Six oh nine. She didn't move.   <Ines waits -> Porter, touched>
+NARRATOR: (silence)   <Ines looks -> Porter, shocked (flash)>
+Ines: You got tall.   <Ines cries -> Porter, touched>
+Porter: Ines?   <Porter searches, worried>
+Ines: I'm right here.   <Ines whispers -> Porter, touched>
+
+[office, night; there: Ines, Porter, Vance]
+NARRATOR: Teo works nights. Every night, somebody leaves him a cup of tea.   <Ines touches [tea], warm>
+Porter: Vance, who keeps leaving me tea?   <Porter asks -> Vance>
+Vance: Your sister. She makes it for you.   <Vance talks -> Porter, warm>
+Porter: Sorry, what?   <Porter shrugs>
+NARRATOR: It comes with a note. The note is always blank. He keeps every one.   <Porter reads [slip: " "], touched>

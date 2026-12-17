@@ -1,0 +1,30 @@
+{
+ "about": "School classroom with a chalkboard and desks.",
+ "set": "room",
+ "size": [44, 38, 14],
+ "at": [-1, 9, 0],
+ "heading": 0,
+ "camera": [-19.0, 21.0, -38.0, 7.0],
+ "rest": [0.15, -2.1, 0],
+ "wall": "E3EAEC",
+ "floor": {"kind": "planks", "color": "BE9160", "alt": "BE9160", "line": "8A623B", "scale": 2.4},
+ "dado": "9DB9C4",
+ "signs": {"board": "MONDAY"},
+ "items": [
+  {"is": "board", "at": [0, 7.6], "on": "back", "sign": "board"},
+  {"is": "clock", "at": [17.5, 10.6], "on": "back"},
+  {"is": "window", "at": [-9, 8.2], "on": "left"},
+  {"is": "window", "at": [5, 8.2], "on": "left"},
+  {"is": "poster", "at": [8, 8.4], "on": "right"},
+  {"is": "poster", "at": [3, 8.4], "on": "right", "color": "C8714E"},
+  {"is": "poster", "at": [-2, 8.4], "on": "right", "color": "4E7F5E"},
+  {"is": "hooks", "at": [-8, 5], "on": "front"},
+  {"is": "door", "at": [8, 0], "on": "front"},
+  {"is": "desk", "at": [-12, 0]},
+  {"is": "desk", "at": [11, 0]},
+  {"is": "desk", "at": [-12, -8]},
+  {"is": "desk", "at": [11, -8]},
+  {"is": "shelf", "at": [17, 17.6], "width": 7, "height": 5.5},
+  {"is": "plant", "at": [-19.5, 16]}
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "chosen": "Lost Property",
+ "concepts": [
+  {
+   "title": "Lost Property",
+   "premise": "Everything that will be lost tomorrow turns up tonight at one lost property office, with a tag saying who will lose it. Tonight a boy walks in wearing a tag.",
+   "rule": "What you lose is not gone. Everyone else can still see it; only the one who lost it cannot see it, hear it or be told about it. Keep one thing back, and the loss passes to somebody else.",
+   "hero_wants": "Ines, the night clerk, wants to find the brother she lost six years ago.",
+   "stakes": "If she hides the boy past 6:10, the empty place in the count will be filled by another person.",
+   "expected_ending": "The boy turns out to be her lost brother and she saves him.",
+   "real_ending": "Her brother has worked beside her every night: she is the one person who cannot see him. She lets him lose her instead, so that she can see him, and now he is the one who asks who keeps leaving the tea.",
+   "score": 9,
+   "closest_cliche": "The clerk of a magical office; a hidden figure the hero cannot perceive.",
+   "reason": "The rule is funny with a watch and terrible with a person, which is rare. The twist uses the same rule as the first joke, and the last line changes the meaning of the first scene."
+  },
+  {
+   "title": "Quiet Hours",
+   "premise": "In one apartment block a notice appears: between two and three, do not answer anyone you know.",
+   "rule": "The voices at the door are real. They are the people you love, asking for what they would never ask by day.",
+   "hero_wants": "Sami wants his father to say one honest sentence.",
+   "stakes": "Whatever you answer at night is binding in the morning.",
+   "expected_ending": "The voices are monsters imitating the family.",
+   "real_ending": "Sami has been knocking at his father's door as well, every night, and the father wrote the notice so that nobody would have to hear what Sami asks.",
+   "score": 8,
+   "closest_cliche": "Do not open the door at night.",
+   "reason": "Takes the monster out of a known set-up and finds something worse. Needs many doors and voices in little time."
+  },
+  {
+   "title": "Second Floor, Please",
+   "premise": "A lift attendant in a tower block takes people to floors that are decisions they did not make.",
+   "rule": "You may look for as long as the door is open. If you step out, the person who lives there steps in.",
+   "hero_wants": "Rosa wants to see the floor where she did not leave.",
+   "stakes": "The version of her that lives there has been waiting at the door for years.",
+   "expected_ending": "She steps out, regrets it and fights to come back.",
+   "real_ending": "The attendant is the other Rosa. She stepped in long ago and has been sending her back to the wrong floor to keep the job and the life.",
+   "score": 7,
+   "closest_cliche": "Parallel lives seen through doors.",
+   "reason": "A good antagonist with a reason, but alternative lives are familiar."
+  },
+  {
+   "title": "Honest Weight",
+   "premise": "A corner shop scale weighs anything, secrets too. People come at night to find out how heavy theirs are.",
+   "rule": "A secret weighs what it would cost if it were known. Only the owner can lift it off the scale.",
+   "hero_wants": "The shopkeeper wants to know which customer is lying about a fire.",
+   "stakes": "The scale breaks above a certain weight, and what is on it is spoken aloud.",
+   "expected_ending": "The nervous customer is guilty.",
+   "real_ending": "The heaviest thing in the shop turns out to be the shopkeeper's own silence: they saw it, and the liar has been protecting them.",
+   "score": 7,
+   "closest_cliche": "The magic shop that weighs souls.",
+   "reason": "Strong object, good reversal, but the fire has to be explained."
+  },
+  {
+   "title": "The Understudy",
+   "premise": "A company hires people to attend your worst moments for you. You wake up afterwards and it is done. The understudy remembers it instead.",
+   "rule": "The understudy keeps the memory; the client keeps the consequences.",
+   "hero_wants": "Dov wants one client's memory removed: he has fallen in love at a funeral that was not his.",
+   "stakes": "Every job adds a grief that is not his, and he can no longer tell which are.",
+   "expected_ending": "He quits and finds out who he really is.",
+   "real_ending": "He learns he was once a client, and the understudy who took his worst day has been looking for him to give it back, because it was also his best.",
+   "score": 6,
+   "closest_cliche": "Memory removal as a service.",
+   "reason": "Moving, but close to several known films."
+  },
+  {
+   "title": "Minutes",
+   "premise": "In one office the meeting minutes are written before the meeting, and they are always right.",
+   "rule": "Whoever reads the minutes must say their lines. Whoever does not read them can say anything.",
+   "hero_wants": "Pia, a temp, wants to stop the item called 'Pia leaves'.",
+   "stakes": "The last item has no speaker, only the words 'nobody objects'.",
+   "expected_ending": "She rewrites the minutes and gets the boss fired.",
+   "real_ending": "She realises that the minutes are written by whoever stays silent, and that she has been silent for three months. She objects to her own plan first.",
+   "score": 6,
+   "closest_cliche": "The document that predicts the future.",
+   "reason": "Funny, but the ending comes close to a lesson about speaking up."
+  },
+  {
+   "title": "The Loan",
+   "premise": "A library lends one year of a stranger's life. It must be returned in the same condition.",
+   "rule": "You live it as yours. Anything you change stays changed for its owner.",
+   "hero_wants": "Anton wants the year in which somebody loved him.",
+   "stakes": "The owner of that year is standing at the desk and wants it back early.",
+   "expected_ending": "He refuses to return it and is hunted.",
+   "real_ending": "The owner asks him to keep it: in the original she said no, and he is the one who made her say yes.",
+   "score": 5,
+   "closest_cliche": "Borrowed lives.",
+   "reason": "The moral side of the ending is unclear."
+  },
+  {
+   "title": "Witness Number Nine",
+   "premise": "After every accident the same person is among the witnesses, in photos going back ninety years.",
+   "rule": "They can only be where something is about to be forgotten.",
+   "hero_wants": "An insurance clerk wants to prove the witness causes the accidents.",
+   "stakes": "The witness has just sat down opposite her.",
+   "expected_ending": "The witness is Death.",
+   "real_ending": "The witness is there because nobody else will remember it; the clerk has already forgotten the accident that she survived this morning.",
+   "score": 4,
+   "closest_cliche": "The immortal bystander in old photos.",
+   "reason": "Seen often; most viewers would think of Death at once."
+  }
+ ]
+}

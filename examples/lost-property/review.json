@@ -1,0 +1,105 @@
+{
+ "arc": [
+  {
+   "round": 1,
+   "score": 8.0,
+   "passed": true,
+   "ending_guessed": "",
+   "scores": {
+    "originality": 8,
+    "conflict": 8,
+    "stakes": 8,
+    "motives": 8,
+    "logic": 7,
+    "surprise": 7,
+    "fairness": 9,
+    "payoff": 9,
+    "episodes": 8,
+    "filmable": 8
+   },
+   "biggest_problem": "The rule that she cannot be told is needed for the twist but is only stated. It has to be seen happening, as comedy, before it hurts."
+  }
+ ],
+ "episodes": {
+  "1": [
+   {
+    "round": 1,
+    "score": 6.9,
+    "passed": false,
+    "ending_guessed": "",
+    "scores": {
+     "hook": 8,
+     "clarity": 6,
+     "introductions": 7,
+     "dialogue": 8,
+     "shown": 7,
+     "pace": 7,
+     "tension": 6,
+     "surprise": 6,
+     "emotion": 6,
+     "ending": 8
+    },
+    "biggest_problem": "The price of being lost is never felt, and the last turn depends on a name the viewer has only seen for a second on a photo."
+   },
+   {
+    "round": 2,
+    "score": 7.6,
+    "passed": true,
+    "ending_guessed": "",
+    "scores": {
+     "hook": 8,
+     "clarity": 7,
+     "introductions": 8,
+     "dialogue": 8,
+     "shown": 7,
+     "pace": 7,
+     "tension": 7,
+     "surprise": 8,
+     "emotion": 8,
+     "ending": 8
+    },
+    "biggest_problem": "The opening asks for attention: three small jokes before the boy arrives. They are good jokes."
+   }
+  ],
+  "2": [
+   {
+    "round": 1,
+    "score": 7.3,
+    "passed": false,
+    "ending_guessed": "",
+    "scores": {
+     "hook": 8,
+     "clarity": 5,
+     "introductions": 7,
+     "dialogue": 8,
+     "shown": 8,
+     "pace": 7,
+     "tension": 7,
+     "surprise": 6,
+     "emotion": 9,
+     "ending": 8
+    },
+    "biggest_problem": "The rule that everything rests on is not explained in this episode, and Milo gives the secret away before the count of the room can."
+   },
+   {
+    "round": 2,
+    "score": 7.9,
+    "passed": true,
+    "ending_guessed": "",
+    "scores": {
+     "hook": 8,
+     "clarity": 7,
+     "introductions": 7,
+     "dialogue": 8,
+     "shown": 8,
+     "pace": 7,
+     "tension": 8,
+     "surprise": 8,
+     "emotion": 9,
+     "ending": 9
+    },
+    "biggest_problem": "A viewer needs to watch the picture: the porter must be clearly visible beside her on the square and in the count."
+   }
+  ]
+ }
+}

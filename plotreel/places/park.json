@@ -1,0 +1,22 @@
+{
+ "about": "Park path beside a pond.",
+ "set": "town",
+ "at": [
+  440,
+  84,
+  0.16
+ ],
+ "heading": -12,
+ "crowd": 5,
+ "rest": [
+  0.15,
+  -2.1,
+  0
+ ],
+ "camera": [
+  -30,
+  30,
+  -30,
+  30
+ ]
+}

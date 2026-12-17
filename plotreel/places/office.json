@@ -1,0 +1,27 @@
+{
+ "about": "Open office with computers, filing cabinets and windows.",
+ "set": "room",
+ "size": [46, 34, 13],
+ "at": [0, 4.5, 0],
+ "heading": 0,
+ "camera": [-21.0, 21.0, -31.5, 9.5],
+ "rest": [0.15, -2.1, 0],
+ "wall": "DCE1E4",
+ "floor": {"kind": "tiles", "color": "A9B2BA", "alt": "A9B2BA", "line": "929CA6", "scale": 3.4},
+ "signs": {"company": "ACCOUNTS"},
+ "items": [
+  {"is": "computer", "at": [-13, 10]},
+  {"is": "computer", "at": [13, 10]},
+  {"is": "computer", "at": [-15, -4]},
+  {"is": "computer", "at": [15, -4]},
+  {"is": "cabinet", "at": [-4, 15.6], "count": 3},
+  {"is": "sign", "at": [0, 9.6], "on": "back", "sign": "company", "width": 14, "height": 3},
+  {"is": "window", "at": [-15, 7.8], "on": "back", "width": 9},
+  {"is": "window", "at": [15, 7.8], "on": "back", "width": 9},
+  {"is": "plant", "at": [7, 14.6], "size": 1.2},
+  {"is": "door", "at": [-2, 0], "on": "left"},
+  {"is": "clock", "at": [4, 9.4], "on": "right"},
+  {"is": "striplight", "at": [-8, 2, 12.7]},
+  {"is": "striplight", "at": [8, 2, 12.7]}
+ ]
+}

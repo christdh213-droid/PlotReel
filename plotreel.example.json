@@ -1,0 +1,19 @@
+{
+ "blender": "",
+ "width": 360,
+ "fps": 24,
+ "samples": 4,
+ "copies_rooms": 1,
+ "copies_town": 1,
+ "seconds": 60,
+ "episodes": 1,
+ "complexity": "standard",
+ "taste": "Mystery and dry humour.",
+ "provider": "ollama",
+ "model": "qwen3:8b",
+ "url": "",
+ "key_env": "PLOTREEL_API_KEY",
+ "music": 0.6,
+ "effects": 0.17,
+ "narrator": {"voice": "af_heart", "speed": 1.15}
+}

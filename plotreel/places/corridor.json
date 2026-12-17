@@ -1,0 +1,26 @@
+{
+ "about": "Long corridor with doors, lockers and a lift at the end.",
+ "set": "room",
+ "size": [24, 60, 13],
+ "at": [0, 17, 0],
+ "heading": 0,
+ "camera": [-10.0, 10.0, -57.0, 10.0],
+ "rest": [0.15, -2.1, 0],
+ "wall": "D6DCD2",
+ "floor": {"kind": "tiles", "color": "BFC4B8", "alt": "BFC4B8", "line": "9DA498", "scale": 3.4},
+ "dado": "7E9C94",
+ "signs": {"corridor": "FLOOR 7"},
+ "items": [
+  {"is": "lift", "at": [0, 0], "on": "back"},
+  {"is": "lockers", "at": [-11, 2], "yaw": 90, "count": 7},
+  {"is": "door", "at": [-6, 0], "on": "right", "color": "5E7F8E"},
+  {"is": "door", "at": [6, 0], "on": "right", "color": "5E7F8E"},
+  {"is": "door", "at": [-18, 0], "on": "right", "color": "5E7F8E"},
+  {"is": "sign", "at": [0, 11], "on": "back", "sign": "corridor", "width": 7, "height": 1.7},
+  {"is": "door", "at": [-22, 0], "on": "left", "color": "5E7F8E"},
+  {"is": "striplight", "at": [0, 20, 12.7]},
+  {"is": "striplight", "at": [0, 6, 12.7]},
+  {"is": "striplight", "at": [0, -8, 12.7]},
+  {"is": "plant", "at": [9, 27]}
+ ]
+}

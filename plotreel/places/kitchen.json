@@ -1,0 +1,22 @@
+{
+ "about": "Home kitchen with a table, units and a fridge.",
+ "set": "room",
+ "size": [36, 30, 13],
+ "at": [1, 2.5, 0],
+ "heading": 0,
+ "camera": [-17.0, 15.0, -27.5, 9.5],
+ "rest": [0.15, -2.1, 0],
+ "wall": "F0E4C6",
+ "floor": {"kind": "tiles", "color": "CFC2A4", "alt": "CFC2A4", "line": "A89A7C", "scale": 3.4},
+ "dado": "8FAE9A",
+ "items": [
+  {"is": "kitchen", "at": [-4, 13.4], "width": 17},
+  {"is": "fridge", "at": [8.6, 13.2]},
+  {"is": "window", "at": [14, 7.8], "on": "back", "width": 5, "curtain": "D9A33C"},
+  {"is": "table", "at": [-11, 1], "width": 6, "color": "B98453", "edge": "8A5A34"},
+  {"is": "door", "at": [0, 0], "on": "right"},
+  {"is": "clock", "at": [-15, 6.4], "on": "back"},
+  {"is": "pendant", "at": [0, 3, 10]},
+  {"is": "plant", "at": [15, -8]}
+ ]
+}

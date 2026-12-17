@@ -1,0 +1,53 @@
+[office, night; there: Ines, Porter, Vance]
+NARRATOR: Everything you will lose tomorrow arrives here tonight.   <Ines works>
+NARRATOR: Ines works nights. Every night, somebody leaves her a cup of tea.   <Porter touches [tea], warm>
+Ines: Vance, who keeps leaving me tea?   <Ines asks -> Vance>
+Vance: The porter. He makes it for you.   <Vance talks -> Ines>
+Ines: Sorry, what?   <Ines shrugs>
+Vance: Drink it while it's hot.   <Vance talks -> Ines, tired>
+NARRATOR: It came with a note. The note was always blank.   <Ines reads [slip], confused>
+Vance: Have you seen my watch?   <Vance searches>
+Ines: It's right in front of you.   <Ines talks -> Vance>
+Vance: Where?   <Vance looks -> watch, confused>
+NARRATOR: Because lost isn't gone. Everyone can still see it, except the one who lost it.   <Ines takes [watch], smug>
+
+[office, night; there: Ines, Vance]
+NARRATOR: At eleven forty, the printer woke up.   <Ines looks -> printer (flicker)>
+Ines: That's not a thing. That's a child.   <Milo appears -> Ines>
+Milo: Somebody put this on me.   <Milo shows -> Ines [tag], calm>
+Ines: Has it ever been a person before?   <Ines asks -> Vance, worried>
+Vance: Once.   <Vance stares -> Ines>
+Vance: Ten past six in the morning, he goes back out. Don't learn his name.   <Vance refuses -> Ines>
+Milo: I'm Milo.   <Milo waves -> Ines, calm>
+Ines: Who's going to lose him? You've got your thumb on it.   <Ines accuses -> Vance>
+
+[corridor, night; there: Ines, Milo]
+Ines: My brother, Teo. He went at ten past six as well.   <Ines shows -> Milo [portrait], sad>
+Milo: Did you lose him?   <Milo asks -> Ines>
+Ines: He ran off.   <Ines denies -> Milo>
+Milo: You looked at the floor when you said that.   <Milo talks -> Ines, curious>
+NARRATOR: He held it out. Nobody's thumb was on it now.   <Milo gives -> Ines [tag]>
+Ines: Vance.   <Ines reads [tag: "LOST BY: VANCE"], shocked>
+
+[office, night; there: Ines, Vance]
+Ines: He's yours.   <Ines accuses -> Vance, angry>
+Vance: My grandson.   <Vance confesses -> Ines>
+Ines: You'd walk past him every day and never know.   <Ines argues -> Vance>
+Vance: The count is never short. Keep one back, and it takes somebody else's.   <Vance explains -> Ines, stern>
+Vance: I won't do that to a stranger. Not again.   <Vance refuses -> Ines, sad>
+NARRATOR: She heard the 'again'. She went anyway.   <Ines leaves>
+
+[basement, dark; there: Ines, Milo]
+Milo: What happens to me at ten past six?   <Milo whispers -> Ines>
+Ines: Nothing. He just won't see you. Ever.   <Ines kneels -> Milo, sad>
+NARRATOR: Six oh nine. Six ten.   <Milo hides, worried (shake)>
+NARRATOR: At eleven minutes past, the tag changed its mind.   <Ines reads [tag: "NOT LOST"]>
+Milo: Did we win?   <Milo celebrates -> Ines>
+
+[office, evening; there: Ines, Milo, Vance]
+NARRATOR: Upstairs, the printer had been running.   <Ines looks -> printer, worried>
+Vance: I'm sorry. This one's yours.   <Vance gives -> Ines [tag: "INES. TOMORROW 6:10"], sad>
+NARRATOR: Her own name. And under it, the one who would lose her.   <Ines reads [tag: "LOST BY: TEO"], shocked>
+Vance: Ines? Why are you smiling?   <Vance asks -> Ines, worried>
+Ines: You can't lose somebody you haven't got.   <Ines talks -> Vance, touched>
+Ines: He's here.   <Ines stares, touched>

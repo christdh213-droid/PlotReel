@@ -1,0 +1,200 @@
+{
+ "title": "Lost Property",
+ "after_episode": 2,
+ "rules": [
+  {
+   "rule": "Whatever will be lost tomorrow arrives tonight, with a tag: what, when, and who will lose it.",
+   "limit": "The tag cannot be changed, only obeyed or cheated."
+  },
+  {
+   "rule": "Lost does not mean gone. Everyone can see it except the one who lost it.",
+   "limit": "The loser cannot see it, hear it or take in a word about where it is. Writing looks blank, sentences slide off."
+  },
+  {
+   "rule": "The count is never short.",
+   "limit": "Keep one thing back past its time and the loss passes to somebody else, who did nothing."
+  },
+  {
+   "rule": "Two people cannot lose each other. It only goes one way.",
+   "limit": "If the lost one loses you, you get your sight back, and they pay with theirs."
+  }
+ ],
+ "people": {
+  "ines": {
+   "name": "Ines",
+   "role": "Night clerk, 27, quick and tired",
+   "look": {
+    "build": "b",
+    "height": "adult",
+    "skin": "C98A5E",
+    "hair": "bun",
+    "hair_color": "2A1B16",
+    "outfit": "coat",
+    "top": "2F7F86",
+    "legs": "3A3440",
+    "accent": "F2C14E",
+    "voice": "bf_isabella"
+   },
+   "state": "Lost to Teo, visible to everyone else",
+   "available": true
+  },
+  "vance": {
+   "name": "Vance",
+   "role": "The manager, 64, correct and evasive",
+   "look": {
+    "build": "a",
+    "height": "tall",
+    "skin": "F0C6A0",
+    "hair": "short",
+    "hair_color": "A9ADB5",
+    "outfit": "suit",
+    "top": "4A4F63",
+    "legs": "2C3344",
+    "accent": "9C3B32",
+    "wear": [
+     "glasses"
+    ],
+    "voice": "bm_george"
+   },
+   "state": "Still manager",
+   "available": true
+  },
+  "milo": {
+   "name": "Milo",
+   "role": "The boy with the tag, 10, direct and unafraid",
+   "look": {
+    "build": "a",
+    "height": "child",
+    "skin": "F2CFB0",
+    "hair": "curly",
+    "hair_color": "B5672E",
+    "outfit": "hoodie",
+    "top": "D9604C",
+    "legs": "34455F",
+    "accent": "F4E6CC",
+    "voice": "af_sky"
+   },
+   "state": "Safe",
+   "available": true
+  },
+  "porter": {
+   "name": "Porter",
+   "role": "The night porter, 18, carries things and makes the tea",
+   "look": {
+    "build": "a",
+    "height": "teen",
+    "skin": "C98A5E",
+    "hair": "short",
+    "hair_color": "2A1B16",
+    "outfit": "uniform",
+    "top": "6E7F5A",
+    "legs": "3C4236",
+    "accent": "E3C04A",
+    "wear": [
+     "scarf"
+    ],
+    "voice": "am_puck"
+   },
+   "state": "Teo. Works nights",
+   "available": true
+  }
+ },
+ "relationships": [
+  {
+   "a": "ines",
+   "b": "porter",
+   "now": "Brother and sister. She sees him, he cannot see her."
+  },
+  {
+   "a": "ines",
+   "b": "vance",
+   "now": "The debt is out in the open."
+  }
+ ],
+ "knows": [
+  {
+   "who": "ines",
+   "knows": "Everything."
+  },
+  {
+   "who": "porter",
+   "knows": "That Ines is lost to him, and why. He cannot take in who leaves the tea."
+  },
+  {
+   "who": "vance",
+   "knows": "Everything. He has confessed."
+  },
+  {
+   "who": "milo",
+   "knows": "Everything he saw."
+  }
+ ],
+ "things": {
+  "tag": "Used up",
+  "slip": "Teo keeps every note",
+  "portrait": "With Ines",
+  "printer": "In the office"
+ },
+ "written_on_things": {
+  "tag": "LOST BY: TEO",
+  "printer": "TEO. LOST BY: INES",
+  "slip": " "
+ },
+ "clues_planted": [
+  "blank_note",
+  "never_short",
+  "only_once",
+  "scarf",
+  "sorry_what",
+  "the_watch"
+ ],
+ "open": [],
+ "closed": [
+  "tea",
+  "the_boy",
+  "vance_once",
+  "where_teo"
+ ],
+ "overdue": [],
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Lost Property: Ten Past Six",
+   "places": [
+    "office",
+    "corridor",
+    "basement"
+   ],
+   "events": [
+    "Ines works nights at an office where everything that will be lost tomorrow arrives tonight. Somebody leaves her tea with a blank note.",
+    "Vance cannot see the watch he lost, though it lies in front of him.",
+    "A boy, Milo, arrives with a tag: lost at 6:10.",
+    "Ines tells Milo that her brother Teo ran off at ten past six. Milo does not believe her.",
+    "The tag says that Vance will lose Milo. Milo is his grandson.",
+    "Vance refuses to keep him back: the count takes somebody else's, and it happened once.",
+    "Ines hides Milo in the basement until after 6:10. His tag changes to NOT LOST.",
+    "The printer makes a new tag: Ines, tomorrow 6:10, lost by Teo."
+   ],
+   "last_moment": "Ines smiles at the tag that says Teo will lose her: you cannot lose somebody you haven't got."
+  },
+  {
+   "number": 2,
+   "title": "Lost Property: Four in the Room",
+   "places": [
+    "plaza",
+    "office"
+   ],
+   "events": [
+    "Ines admits that she told Teo to wait and took a phone call.",
+    "She waits a whole day on the square. The porter is next to her; Milo waves at him.",
+    "Vance confesses: he kept Milo back six years ago and the count took Teo, lost by Ines.",
+    "Ines asks Milo how many people are in the room. Four. She can count three.",
+    "The porter is Teo. His notes were never blank.",
+    "Ines lets ten past six come, though Teo begs her not to.",
+    "She sees Teo. Teo can no longer see her.",
+    "Teo finds tea and a blank note every night, and keeps every note."
+   ],
+   "last_moment": "Teo keeps the blank note while Ines stands beside him."
+  }
+ ]
+}

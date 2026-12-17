@@ -1,0 +1,22 @@
+{
+ "about": "Town square in front of the city hall.",
+ "set": "town",
+ "at": [
+  0,
+  51,
+  0.5
+ ],
+ "heading": 8,
+ "crowd": 10,
+ "rest": [
+  0.15,
+  -2.1,
+  0
+ ],
+ "camera": [
+  -60,
+  60,
+  -30,
+  40
+ ]
+}

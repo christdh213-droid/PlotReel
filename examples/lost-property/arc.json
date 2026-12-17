@@ -1,0 +1,282 @@
+{
+ "title": "Lost Property",
+ "logline": "Everything that will be lost tomorrow turns up tonight at one counter. When a boy walks in wearing a tag, the night clerk hides him, and learns what the place took from her the last time somebody did that.",
+ "tone": "Quiet suspense with dry humour; warm underneath, never cute.",
+ "rules": [
+  {
+   "rule": "Whatever will be lost tomorrow arrives tonight, with a tag: what, when, and who will lose it.",
+   "limit": "The tag cannot be changed, only obeyed or cheated."
+  },
+  {
+   "rule": "Lost does not mean gone. Everyone can see it except the one who lost it.",
+   "limit": "The loser cannot see it, hear it or take in a word about where it is. Writing looks blank, sentences slide off."
+  },
+  {
+   "rule": "The count is never short.",
+   "limit": "Keep one thing back past its time and the loss passes to somebody else, who did nothing."
+  },
+  {
+   "rule": "Two people cannot lose each other. It only goes one way.",
+   "limit": "If the lost one loses you, you get your sight back, and they pay with theirs."
+  }
+ ],
+ "cast": [
+  {
+   "key": "ines",
+   "name": "Ines",
+   "role": "Night clerk, 27, quick and tired",
+   "want": "To find her brother Teo, lost six years ago at ten past six.",
+   "fear": "That he is dead and that it was her fault.",
+   "secret": "She tells people he ran off. In truth she told him to wait and took a phone call.",
+   "changes": "From looking everywhere for him to letting herself be the one who is lost.",
+   "build": "b",
+   "height": "adult",
+   "skin": "C98A5E",
+   "hair": "bun",
+   "hair_color": "2A1B16",
+   "outfit": "coat",
+   "top": "2F7F86",
+   "legs": "3A3440",
+   "accent": "F2C14E",
+   "voice": "bf_isabella"
+  },
+  {
+   "key": "vance",
+   "name": "Vance",
+   "role": "The manager, 64, correct and evasive",
+   "want": "To keep the count right, whatever it costs him.",
+   "fear": "That he will do again what he did six years ago.",
+   "secret": "He once kept his own grandson back. The count took Teo instead. He hired Ines out of guilt.",
+   "changes": "From hiding behind the rule to telling her what he did.",
+   "build": "a",
+   "height": "tall",
+   "skin": "F0C6A0",
+   "hair": "short",
+   "hair_color": "A9ADB5",
+   "outfit": "suit",
+   "top": "4A4F63",
+   "legs": "2C3344",
+   "accent": "9C3B32",
+   "wear": [
+    "glasses"
+   ],
+   "voice": "bm_george"
+  },
+  {
+   "key": "milo",
+   "name": "Milo",
+   "role": "The boy with the tag, 10, direct and unafraid",
+   "want": "To know who is going to lose him.",
+   "fear": "That nobody will notice.",
+   "secret": "He can see somebody in the room whom Ines never answers.",
+   "changes": "From being handed around to deciding what he says out loud.",
+   "build": "a",
+   "height": "child",
+   "skin": "F2CFB0",
+   "hair": "curly",
+   "hair_color": "B5672E",
+   "outfit": "hoodie",
+   "top": "D9604C",
+   "legs": "34455F",
+   "accent": "F4E6CC",
+   "voice": "af_sky"
+  },
+  {
+   "key": "porter",
+   "name": "Porter",
+   "role": "The night porter, 18, carries things and makes the tea",
+   "want": "To be spoken to by one particular person.",
+   "fear": "That she would choose him over herself.",
+   "secret": "He is Teo, Ines's brother. He has worked next to her for a year.",
+   "changes": "From the one who waits to be seen to the one who cannot see.",
+   "build": "a",
+   "height": "teen",
+   "skin": "C98A5E",
+   "hair": "short",
+   "hair_color": "2A1B16",
+   "outfit": "uniform",
+   "top": "6E7F5A",
+   "legs": "3C4236",
+   "accent": "E3C04A",
+   "wear": [
+    "scarf"
+   ],
+   "voice": "am_puck"
+  }
+ ],
+ "relationships": [
+  {
+   "a": "ines",
+   "b": "vance",
+   "now": "She thinks he is a cold man who gave her a chance.",
+   "later": "She knows he cost her Teo, and that he has been trying to pay it back."
+  },
+  {
+   "a": "vance",
+   "b": "milo",
+   "now": "He pretends not to know the boy.",
+   "later": "He is his grandfather, and says so."
+  },
+  {
+   "a": "ines",
+   "b": "porter",
+   "now": "She never answers him.",
+   "later": "He is her brother. She sees him at last, and he can no longer see her."
+  },
+  {
+   "a": "ines",
+   "b": "milo",
+   "now": "She sees her brother in him.",
+   "later": "He counts the people in the room for her."
+  }
+ ],
+ "things": [
+  {
+   "key": "watch",
+   "is": "watch",
+   "color": "D9A93C",
+   "matters": "Vance cannot see his own lost watch. The rule as a joke."
+  },
+  {
+   "key": "tag",
+   "is": "ticket",
+   "color": "F8EBC8",
+   "text": "BOY. LOST TOMORROW 6:10",
+   "matters": "Milo's tag, later the one for Ines."
+  },
+  {
+   "key": "printer",
+   "is": "machine",
+   "color": "5F8C8A",
+   "text": "COUNT: 212",
+   "matters": "Prints the tags and keeps the count."
+  },
+  {
+   "key": "tea",
+   "is": "cup",
+   "color": "C8714E",
+   "matters": "Somebody leaves it on her counter every night."
+  },
+  {
+   "key": "slip",
+   "is": "note",
+   "color": "F8F1DE",
+   "matters": "The note under the tea. Blank to her."
+  },
+  {
+   "key": "portrait",
+   "is": "photo",
+   "color": "9FC3D8",
+   "text": "TEO, 12. YELLOW SCARF",
+   "matters": "The last picture of her brother.",
+   "of": "porter"
+  }
+ ],
+ "twists": [
+  {
+   "key": "passed_on",
+   "viewers_believe": "If Ines hides the boy until after 6:10, they have won.",
+   "truth": "The loss passes to Ines herself. And her tag says who will lose her: Teo. You can only be lost by somebody who still has you, so he is alive and near.",
+   "clues": [
+    {
+     "key": "never_short",
+     "what": "Vance says that the count is never short."
+    },
+    {
+     "key": "only_once",
+     "what": "Asked if it was ever a person before, Vance says: once. And will not say what happened."
+    }
+   ],
+   "episode": 1
+  },
+  {
+   "key": "the_porter",
+   "viewers_believe": "Teo is somewhere out there and has to reach Ines before 6:10. The porter is part of the furniture.",
+   "truth": "The porter is Teo. He has stood beside her every night; she is the only one who cannot see him.",
+   "clues": [
+    {
+     "key": "the_watch",
+     "what": "Vance looks straight at the watch he lost and cannot see it."
+    },
+    {
+     "key": "sorry_what",
+     "what": "Whenever Vance mentions who makes the tea, Ines says: sorry, what?"
+    },
+    {
+     "key": "blank_note",
+     "what": "The note under the cup is blank to her every night, and she finds that funny."
+    },
+    {
+     "key": "scarf",
+     "what": "The photo says yellow scarf. The porter wears one from the first scene."
+    }
+   ],
+   "episode": 2
+  }
+ ],
+ "threads": [
+  {
+   "key": "the_boy",
+   "question": "Who is going to lose the boy, and can it be stopped?",
+   "answer": "Vance, his grandfather. Yes, but the loss passes on.",
+   "opens": 1,
+   "closes": 1
+  },
+  {
+   "key": "vance_once",
+   "question": "What happened the one time it was a person?",
+   "answer": "Vance kept Milo back when he was four. The count took Teo.",
+   "opens": 1,
+   "closes": 2
+  },
+  {
+   "key": "where_teo",
+   "question": "Where is Teo?",
+   "answer": "Beside her, every night.",
+   "opens": 1,
+   "closes": 2
+  },
+  {
+   "key": "tea",
+   "question": "Who leaves the tea?",
+   "answer": "Teo. At the end, Ines.",
+   "opens": 1,
+   "closes": 2
+  }
+ ],
+ "ending": "Vance offers the way out: put Milo back on the bench, and her tag goes blank. Ines refuses. Two people cannot lose each other, so at ten past six Teo loses her and she stops having lost him. She sees him, tall, in the old yellow scarf, calling her name into a room where she is standing. Later that night he finds a cup of tea on the counter and asks who keeps leaving it.",
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Ten Past Six",
+   "hook": "Everything you will lose tomorrow arrives here tonight. Tonight it is a boy.",
+   "goal": "Ines wants to stop the boy from being lost.",
+   "obstacle": "Vance forbids it: the count is never short, and the boy has to go at 6:10.",
+   "turns": [
+    "Vance cannot find the watch that lies in front of him: what you lose, only you cannot see. The boy arrives with a tag on his wrist.",
+    "Vance covers the name of the person who will lose him. Ines, who lost a brother of that age at that same time of day, decides to find out.",
+    "The tag says Vance. The boy is his grandson, and he is going to let it happen, because the last time somebody was kept back, a stranger paid.",
+    "Ines hides Milo in the basement until it is past ten past six. The tag goes blank. They have won."
+   ],
+   "payoff": "Milo is saved; we learn who would have lost him and what saving him costs.",
+   "closing": "The printer starts again. The new tag says INES. TOMORROW 6:10. LOST BY TEO. She smiles: you can only be lost by somebody who still has you.",
+   "why_it_ends_there": "The tag is the direct result of hiding Milo, and it changes her aim from saving a stranger to meeting her brother before she disappears for him."
+  },
+  {
+   "number": 2,
+   "title": "Four in the Room",
+   "hook": "Ines has until ten past six to be found by a brother who has not called in six years.",
+   "goal": "Ines wants to find Teo before he loses her.",
+   "obstacle": "She cannot be told where he is, and Vance wants to undo it by giving Milo back.",
+   "turns": [
+    "She waits where she lost him, with Milo. Milo waves at somebody. She says: sorry, what?",
+    "Vance confesses: he kept Milo back six years ago and the count took Teo. He offers to put Milo back so that her tag goes blank.",
+    "Ines notices the hole in Vance's sentences. She asks Milo how many people are in the room. Four. She counts three.",
+    "The porter holds up the note she has always found blank. Two people cannot lose each other: if she lets ten past six come, she will see him and he will not see her. He begs her not to. She cannot hear him."
+   ],
+   "payoff": "She sees Teo. Every odd moment of both episodes means something else now.",
+   "closing": "Teo, alone at the counter, finds a cup of tea. Who keeps leaving me tea? Vance says: drink it while it is hot.",
+   "why_it_ends_there": "The choice is made and paid for, and the first joke of the story has changed sides."
+  }
+ ]
+}

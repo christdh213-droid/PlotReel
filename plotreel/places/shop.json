@@ -1,0 +1,25 @@
+{
+ "about": "Small corner shop with full shelves and a till.",
+ "set": "room",
+ "size": [42, 34, 14],
+ "at": [0, 3.5, 0],
+ "heading": 0,
+ "camera": [-19.0, 19.0, -30.5, 10.5],
+ "rest": [0.15, -2.1, 0],
+ "wall": "EADFC4",
+ "floor": {"kind": "tiles", "color": "CBBF9F", "alt": "CBBF9F", "line": "A89873", "scale": 3.4},
+ "dado": "5A8A72",
+ "signs": {"shop": "OPEN ALL NIGHT"},
+ "items": [
+  {"is": "counter", "at": [10, 9.5], "width": 15},
+  {"is": "shelf", "at": [-11, 15.6], "width": 15, "height": 9, "seed": 3},
+  {"is": "shelf", "at": [9, 15.6], "width": 15, "height": 9, "seed": 5},
+  {"is": "shelf", "at": [-19.4, 0], "yaw": 90, "width": 15, "height": 9, "seed": 7},
+  {"is": "sign", "at": [0, 11.6], "on": "back", "sign": "shop", "width": 15, "height": 3},
+  {"is": "window", "at": [8, 7], "on": "front", "width": 14, "height": 8},
+  {"is": "door", "at": [-12, 0], "on": "front", "color": "3B6B57"},
+  {"is": "pendant", "at": [-8, 2, 10.4]},
+  {"is": "pendant", "at": [7, 2, 10.4]},
+  {"is": "boxes", "at": [13, -9], "count": 4}
+ ]
+}

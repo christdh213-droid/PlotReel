@@ -1,0 +1,496 @@
+{
+ "title": "Lost Property: Ten Past Six",
+ "seed": 1,
+ "narrator": {
+  "voice": "af_bella",
+  "speed": 1.2
+ },
+ "cast": {
+  "ines": {
+   "build": "b",
+   "height": "adult",
+   "skin": "C98A5E",
+   "hair": "bun",
+   "hair_color": "2A1B16",
+   "outfit": "coat",
+   "top": "2F7F86",
+   "legs": "3A3440",
+   "accent": "F2C14E",
+   "voice": "bf_isabella",
+   "spoken_name": "Ines"
+  },
+  "vance": {
+   "build": "a",
+   "height": "tall",
+   "skin": "F0C6A0",
+   "hair": "short",
+   "hair_color": "A9ADB5",
+   "outfit": "suit",
+   "top": "4A4F63",
+   "legs": "2C3344",
+   "accent": "9C3B32",
+   "wear": [
+    "glasses"
+   ],
+   "voice": "bm_george",
+   "spoken_name": "Vance"
+  },
+  "milo": {
+   "build": "a",
+   "height": "child",
+   "skin": "F2CFB0",
+   "hair": "curly",
+   "hair_color": "B5672E",
+   "outfit": "hoodie",
+   "top": "D9604C",
+   "legs": "34455F",
+   "accent": "F4E6CC",
+   "voice": "af_sky",
+   "spoken_name": "Milo"
+  },
+  "porter": {
+   "build": "a",
+   "height": "teen",
+   "skin": "C98A5E",
+   "hair": "short",
+   "hair_color": "2A1B16",
+   "outfit": "uniform",
+   "top": "6E7F5A",
+   "legs": "3C4236",
+   "accent": "E3C04A",
+   "wear": [
+    "scarf"
+   ],
+   "voice": "am_puck",
+   "spoken_name": "Porter"
+  }
+ },
+ "things": {
+  "watch": {
+   "is": "watch",
+   "color": "D9A93C"
+  },
+  "tag": {
+   "is": "ticket",
+   "color": "F8EBC8",
+   "text": "BOY. LOST TOMORROW 6:10"
+  },
+  "printer": {
+   "is": "machine",
+   "color": "5F8C8A",
+   "text": "COUNT: 212"
+  },
+  "tea": {
+   "is": "cup",
+   "color": "C8714E"
+  },
+  "slip": {
+   "is": "note",
+   "color": "F8F1DE"
+  },
+  "portrait": {
+   "is": "photo",
+   "color": "9FC3D8",
+   "of": "porter",
+   "text": "TEO, 12. YELLOW SCARF"
+  }
+ },
+ "scenes": [
+  {
+   "place": "office",
+   "light": "night",
+   "music": "playful",
+   "things": [
+    "watch",
+    "tea"
+   ],
+   "beats": [
+    {
+     "say": "Everything you will lose tomorrow arrives here tonight.",
+     "who": "ines",
+     "does": "works"
+    },
+    {
+     "say": "Ines works nights. Every night, somebody leaves her a cup of tea.",
+     "who": "porter",
+     "does": "touches",
+     "thing": "tea",
+     "feeling": "warm"
+    },
+    {
+     "say": "Vance, who keeps leaving me tea?",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "asks",
+     "to": "vance"
+    },
+    {
+     "say": "The porter. He makes it for you.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "talks",
+     "to": "ines"
+    },
+    {
+     "say": "Sorry, what?",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "shrugs"
+    },
+    {
+     "say": "Drink it while it's hot.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "talks",
+     "to": "ines",
+     "feeling": "tired"
+    },
+    {
+     "say": "It came with a note. The note was always blank.",
+     "who": "ines",
+     "does": "reads",
+     "thing": "slip",
+     "feeling": "confused"
+    },
+    {
+     "say": "Have you seen my watch?",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "searches"
+    },
+    {
+     "say": "It's right in front of you.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "talks",
+     "to": "vance"
+    },
+    {
+     "say": "Where?",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "looks",
+     "to": "watch",
+     "feeling": "confused"
+    },
+    {
+     "say": "Because lost isn't gone. Everyone can still see it, except the one who lost it.",
+     "who": "ines",
+     "does": "takes",
+     "thing": "watch",
+     "feeling": "smug"
+    }
+   ],
+   "people": [
+    "ines",
+    "porter",
+    "vance"
+   ]
+  },
+  {
+   "place": "office",
+   "light": "night",
+   "music": "tense",
+   "things": [
+    "printer"
+   ],
+   "beats": [
+    {
+     "say": "At eleven forty, the printer woke up.",
+     "who": "ines",
+     "does": "looks",
+     "to": "printer",
+     "effect": "flicker"
+    },
+    {
+     "say": "That's not a thing. That's a child.",
+     "speaker": "ines",
+     "who": "milo",
+     "does": "appears",
+     "to": "ines"
+    },
+    {
+     "say": "Somebody put this on me.",
+     "speaker": "milo",
+     "who": "milo",
+     "does": "shows",
+     "thing": "tag",
+     "to": "ines",
+     "feeling": "calm"
+    },
+    {
+     "say": "Has it ever been a person before?",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "asks",
+     "to": "vance",
+     "feeling": "worried"
+    },
+    {
+     "say": "Once.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "stares",
+     "to": "ines",
+     "pause": 0.5
+    },
+    {
+     "say": "Ten past six in the morning, he goes back out. Don't learn his name.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "refuses",
+     "to": "ines"
+    },
+    {
+     "say": "I'm Milo.",
+     "speaker": "milo",
+     "who": "milo",
+     "does": "waves",
+     "to": "ines",
+     "feeling": "calm"
+    },
+    {
+     "say": "Who's going to lose him? You've got your thumb on it.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "accuses",
+     "to": "vance"
+    }
+   ],
+   "people": [
+    "ines",
+    "vance"
+   ]
+  },
+  {
+   "place": "corridor",
+   "light": "night",
+   "music": "sad",
+   "beats": [
+    {
+     "say": "My brother, Teo. He went at ten past six as well.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "shows",
+     "thing": "portrait",
+     "to": "milo",
+     "feeling": "sad"
+    },
+    {
+     "say": "Did you lose him?",
+     "speaker": "milo",
+     "who": "milo",
+     "does": "asks",
+     "to": "ines"
+    },
+    {
+     "say": "He ran off.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "denies",
+     "to": "milo"
+    },
+    {
+     "say": "You looked at the floor when you said that.",
+     "speaker": "milo",
+     "who": "milo",
+     "does": "talks",
+     "to": "ines",
+     "feeling": "curious"
+    },
+    {
+     "say": "He held it out. Nobody's thumb was on it now.",
+     "who": "milo",
+     "does": "gives",
+     "to": "ines",
+     "thing": "tag"
+    },
+    {
+     "say": "Vance.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "reads",
+     "thing": "tag",
+     "text": "LOST BY: VANCE",
+     "feeling": "shocked"
+    }
+   ],
+   "people": [
+    "ines",
+    "milo"
+   ]
+  },
+  {
+   "place": "office",
+   "light": "night",
+   "music": "tense",
+   "beats": [
+    {
+     "say": "He's yours.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "accuses",
+     "to": "vance",
+     "feeling": "angry"
+    },
+    {
+     "say": "My grandson.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "confesses",
+     "to": "ines"
+    },
+    {
+     "say": "You'd walk past him every day and never know.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "argues",
+     "to": "vance"
+    },
+    {
+     "say": "The count is never short. Keep one back, and it takes somebody else's.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "explains",
+     "to": "ines",
+     "feeling": "stern"
+    },
+    {
+     "say": "I won't do that to a stranger. Not again.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "refuses",
+     "to": "ines",
+     "feeling": "sad"
+    },
+    {
+     "say": "She heard the 'again'. She went anyway.",
+     "who": "ines",
+     "does": "leaves"
+    }
+   ],
+   "people": [
+    "ines",
+    "vance"
+   ]
+  },
+  {
+   "place": "basement",
+   "light": "dark",
+   "music": "tense",
+   "beats": [
+    {
+     "say": "What happens to me at ten past six?",
+     "speaker": "milo",
+     "who": "milo",
+     "does": "whispers",
+     "to": "ines"
+    },
+    {
+     "say": "Nothing. He just won't see you. Ever.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "kneels",
+     "to": "milo",
+     "feeling": "sad"
+    },
+    {
+     "say": "Six oh nine. Six ten.",
+     "who": "milo",
+     "does": "hides",
+     "effect": "shake",
+     "feeling": "worried"
+    },
+    {
+     "say": "At eleven minutes past, the tag changed its mind.",
+     "who": "ines",
+     "does": "reads",
+     "thing": "tag",
+     "text": "NOT LOST"
+    },
+    {
+     "say": "Did we win?",
+     "speaker": "milo",
+     "who": "milo",
+     "does": "celebrates",
+     "to": "ines"
+    }
+   ],
+   "people": [
+    "ines",
+    "milo"
+   ]
+  },
+  {
+   "place": "office",
+   "light": "evening",
+   "music": "wonder",
+   "things": [
+    "printer"
+   ],
+   "beats": [
+    {
+     "say": "Upstairs, the printer had been running.",
+     "who": "ines",
+     "does": "looks",
+     "to": "printer",
+     "feeling": "worried"
+    },
+    {
+     "say": "I'm sorry. This one's yours.",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "gives",
+     "to": "ines",
+     "thing": "tag",
+     "text": "INES. TOMORROW 6:10",
+     "feeling": "sad"
+    },
+    {
+     "say": "Her own name. And under it, the one who would lose her.",
+     "who": "ines",
+     "does": "reads",
+     "thing": "tag",
+     "text": "LOST BY: TEO",
+     "feeling": "shocked"
+    },
+    {
+     "say": "Ines? Why are you smiling?",
+     "speaker": "vance",
+     "who": "vance",
+     "does": "asks",
+     "to": "ines",
+     "feeling": "worried",
+     "others_feel": "touched"
+    },
+    {
+     "say": "You can't lose somebody you haven't got.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "talks",
+     "to": "vance",
+     "feeling": "touched"
+    },
+    {
+     "say": "He's here.",
+     "speaker": "ines",
+     "who": "ines",
+     "does": "stares",
+     "feeling": "touched",
+     "shot": "close",
+     "pause": 1.2
+    }
+   ],
+   "people": [
+    "ines",
+    "milo",
+    "vance"
+   ]
+  }
+ ],
+ "part": "Part 1 of 2",
+ "signs": {
+  "company": "LOST PROPERTY",
+  "corridor": "STORAGE"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "about": "Dusty basement with pipes, a boiler, boxes and one hanging lamp.",
+ "set": "room",
+ "size": [40, 32, 13],
+ "at": [0, 4, 0],
+ "heading": 0,
+ "camera": [-18.0, 18.0, -30.0, 9.0],
+ "rest": [0.15, -2.1, 0],
+ "wall": "8E8A84",
+ "floor": {"kind": "tiles", "color": "7C7A76", "alt": "757370", "line": "62605C", "scale": 5},
+ "light": {"wash": 0.45, "key": 0.9, "window": 0.1},
+ "items": [
+  {"is": "boiler", "at": [-13, 11]},
+  {"is": "pipes", "at": [0, 15], "width": 38},
+  {"is": "boxes", "at": [-4, 13.5], "count": 7, "seed": 5},
+  {"is": "shelf", "at": [14, 14.6], "width": 9, "height": 7, "seed": 21},
+  {"is": "cabinet", "at": [18, 0], "yaw": -90},
+  {"is": "door", "at": [6, 0], "on": "left", "color": "6B7F86"},
+  {"is": "pendant", "at": [0, 4, 10]},
+  {"is": "boxes", "at": [-14, -8], "count": 4, "seed": 9}
+ ]
+}

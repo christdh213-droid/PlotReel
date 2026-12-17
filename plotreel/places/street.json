@@ -1,0 +1,22 @@
+{
+ "about": "Shopping street with parked cars and shops.",
+ "set": "town",
+ "at": [
+  -62,
+  21.5,
+  0.45
+ ],
+ "heading": 62,
+ "crowd": 7,
+ "rest": [
+  0.15,
+  -2.1,
+  0
+ ],
+ "camera": [
+  -9,
+  40,
+  -40,
+  40
+ ]
+}

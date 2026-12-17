@@ -1,0 +1,25 @@
+{
+ "about": "Family living room with a sofa, TV, lamp and pictures.",
+ "set": "room",
+ "size": [40, 32, 13],
+ "at": [0, 4.5, 0],
+ "heading": 0,
+ "camera": [-18.0, 18.0, -30.5, 8.5],
+ "rest": [0.15, -2.1, 0],
+ "wall": "DFD3BC",
+ "floor": {"kind": "planks", "color": "A9764A", "alt": "A9764A", "line": "77502F", "scale": 2.4},
+ "light": {"wash": 0.85},
+ "items": [
+  {"is": "sofa", "at": [-1, 12.2], "width": 10},
+  {"is": "rug", "at": [0, 3], "width": 18, "depth": 11, "color": "7C8FA6"},
+  {"is": "lamp", "at": [7.4, 13]},
+  {"is": "window", "at": [12.5, 7.6], "on": "back", "width": 6, "curtain": "B86A54"},
+  {"is": "picture", "at": [-4, 9], "on": "back"},
+  {"is": "picture", "at": [2, 9.3], "on": "back", "color": "D9A33C", "width": 3, "height": 2.4},
+  {"is": "shelf", "at": [-14, 14.8], "width": 8, "height": 9, "seed": 11},
+  {"is": "plant", "at": [17.5, 11], "size": 1.2},
+  {"is": "tv", "at": [-18.2, 2], "yaw": 90},
+  {"is": "door", "at": [4, 0], "on": "right"},
+  {"is": "table", "at": [14, -6], "width": 6, "color": "B98453", "edge": "8A5A34"}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "about": "School or office canteen with long tables and a serving hatch.",
+ "set": "room",
+ "size": [52, 40, 14],
+ "at": [0, 9, 0],
+ "heading": 0,
+ "camera": [-24.0, 24.0, -39.0, 8.0],
+ "rest": [0.15, -2.1, 0],
+ "wall": "EFE2C8",
+ "floor": {"kind": "tiles", "color": "BFC6C0", "alt": "BFC6C0", "line": "A0AAA4", "scale": 3.4},
+ "dado": "C97F5C",
+ "signs": {"menu": "LUNCH\nsoup of the day"},
+ "items": [
+  {"is": "sign", "at": [-10, 9.2], "on": "back", "sign": "menu", "width": 12, "height": 5},
+  {"is": "window", "at": [6, 8.6], "on": "back"},
+  {"is": "window", "at": [17, 8.6], "on": "back"},
+  {"is": "counter", "at": [-14, 17.6], "width": 18, "register": false},
+  {"is": "table", "at": [-15, 2], "width": 11},
+  {"is": "table", "at": [15, 3], "width": 11},
+  {"is": "table", "at": [15, -8], "width": 11},
+  {"is": "table", "at": [-15, -9], "width": 11},
+  {"is": "vending", "at": [22, 17]},
+  {"is": "door", "at": [0, 0], "on": "right"},
+  {"is": "striplight", "at": [-8, 2, 13.7]},
+  {"is": "striplight", "at": [8, 2, 13.7]}
+ ]
+}
