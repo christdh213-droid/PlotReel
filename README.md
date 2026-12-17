@@ -1,10 +1,14 @@
 # PlotReel
 
-**v0.1 Alpha · Windows preview**
+**v0.1.0-alpha.1 · Windows-validated preview for supplied stories**
 
 Turn a short English story into a vertical animated film. Describe the cast, location and actions in JSON. PlotReel records the dialogue locally, times the action to the speech, stages each shot in Blender EEVEE, then adds music, effects and captions.
 
-Start with [Overtime](examples/quick/episode-1.json), a two-line office comedy. The [Lost Property](examples/lost-property/) mystery shows how to carry a cast and props across two episodes. Both examples work as inputs without an AI writer or API key. Story generation from a prompt is experimental.
+[Download the Overtime demo (MP4, 3.625 seconds)](https://github.com/christdh213-droid/PlotReel/releases/download/v0.1.0-alpha.1/Overtime.mp4) · [Get the Alpha and checksum](https://github.com/christdh213-droid/PlotReel/releases/tag/v0.1.0-alpha.1)
+
+Start with [Overtime](examples/quick/episode-1.json), a two-line office comedy. The [Lost Property](examples/lost-property/) mystery shows how to carry a cast and props across two episodes. Both examples work as inputs without an AI writer or API key.
+
+Autonomous AI writing is experimental. Validation before publication covered Windows and the supplied demo. Cross-platform installation and hosted CI were unverified at that point. See the [live Windows test runs](https://github.com/christdh213-droid/PlotReel/actions/workflows/tests.yml) for current CI results. This Alpha does not implement autonomous social publishing.
 
 [Story format](docs/STORY_FORMAT.md) · [Example settings](plotreel.example.json) · [Release notes](RELEASE_NOTES.md) · [Third-party notices](THIRD_PARTY.md)
 
