@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlotReel (GlitchLore Autopilot) – Open-source animated shorts</title>
+  <meta name="description" content="Turn a short story into a narrated vertical animation on your PC. See the public alpha in action and try the Windows demo.">
+  <meta name="theme-color" content="#090c17">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://christdh213-droid.github.io/PlotReel/">
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="tour.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="bar wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.webp" width="35" height="34" alt="">PlotReel</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="https://github.com/christdh213-droid/PlotReel">GitHub</a>
+    </nav>
+    <a class="button outline" href="https://github.com/christdh213-droid/PlotReel"><svg aria-hidden="true"><use href="assets/icons.svg#git"/></svg>View on GitHub<svg class="arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="title">
+    <img class="platforms" src="assets/platforms.webp" width="598" height="367" alt="">
+    <div class="intro">
+      <span class="badge">Open Source</span>
+      <h1 id="title">PlotReel <span>(GlitchLore Autopilot)</span></h1>
+      <p>An open-source tool for making animated videos for YouTube Shorts and Instagram Reels. The public alpha adds voices, movement and captions on your PC.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/christdh213-droid/PlotReel"><svg aria-hidden="true"><use href="assets/icons.svg#git"/></svg>View on GitHub<svg class="arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+        <a class="button secondary" href="#walkthrough" aria-haspopup="dialog" id="show-tour"><svg aria-hidden="true"><use href="assets/icons.svg#play"/></svg>How It Works</a>
+      </div>
+    </div>
+  </section>
+  <section aria-label="Features" class="features wrap">
+    <article>
+      <img src="assets/bolt.webp" alt="" width="33" height="34">
+      <h2>End-to-End Animation</h2>
+      <p>Turn a prepared story into a finished video.</p>
+    </article>
+    <article>
+      <img src="assets/stars.webp" alt="" width="33" height="34">
+      <h2>AI-Powered Creation</h2>
+      <p>Try the experimental AI writer for story ideas.</p>
+    </article>
+    <article>
+      <img src="assets/cloud.webp" alt="" width="33" height="34">
+      <h2>Multi-Platform Publishing</h2>
+      <p>Upload manually today. Automatic posting is planned for Autopilot.</p>
+    </article>
+    <article>
+      <img src="assets/code.webp" alt="" width="33" height="34">
+      <h2>Open Source</h2>
+      <p>Free to use, customize and run on your PC.</p>
+    </article>
+  </section>
+  <section class="start">
+    <h2>Get Started</h2>
+    <p>Follow the Windows setup guide on GitHub and run the Overtime demo.</p>
+    <a class="button primary" href="https://github.com/christdh213-droid/PlotReel#before-you-start"><svg aria-hidden="true"><use href="assets/icons.svg#git"/></svg>GitHub Repository<svg class="arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"/></svg></a>
+  </section>
+</main>
+<dialog id="walkthrough" aria-labelledby="how">
+  <div class="tour">
+    <a href="#show-tour" class="close" aria-label="Close walkthrough" autofocus><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></a>
+    <div>
+      <h2 id="how">How It Works</h2>
+      <ol>
+        <li><svg aria-hidden="true"><use href="assets/icons.svg#spark"/></svg><h3>Create a story</h3><p>Try an example or let experimental AI suggest an original idea.</p></li>
+        <li><svg aria-hidden="true"><use href="assets/icons.svg#mic"/></svg><h3>Generate a voice</h3><p>PlotReel reads your story aloud and gives each character a voice.</p></li>
+        <li><svg aria-hidden="true"><use href="assets/icons.svg#clapper"/></svg><h3>Build the animation</h3><p>Characters move and speak in places you choose.</p></li>
+        <li><svg aria-hidden="true"><use href="assets/icons.svg#film"/></svg><h3>Render the video</h3><p>Animation, sound and captions become one video.</p></li>
+        <li><svg aria-hidden="true"><use href="assets/icons.svg#check"/></svg><h3>Check the quality</h3><p>PlotReel checks the picture, sound and timing.</p></li>
+        <li><svg aria-hidden="true"><use href="assets/icons.svg#cloud"/></svg><h3>Publish</h3><p>Upload it yourself today. Automatic posting is planned for supported accounts once you connect them and enable uploads.</p></li>
+      </ol>
+    </div>
+    <figure>
+      <figcaption><strong>Overtime</strong>Public alpha demo</figcaption>
+      <video controls playsinline preload="none" poster="assets/overtime.webp" width="360" height="640" aria-label="Overtime, a short animated office comedy with captions" aria-describedby="transcript">
+        <source src="assets/Overtime.mp4" type="video/mp4">
+        <a href="assets/Overtime.mp4">Download Overtime</a>
+      </video>
+      <details id="transcript"><summary>Transcript</summary><p>In an office, Ada looks up as playful music plays. The narrator says, “Ada invented time travel.” Ada replies, “Great. Another Monday.”</p></details>
+    </figure>
+  </div>
+</dialog>
+</body>
+</html>
